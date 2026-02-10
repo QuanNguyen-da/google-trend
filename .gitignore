@@ -1,0 +1,8 @@
+node_modules/
+credentials.json
+*.csv
+*.json
+!package.json
+!package-lock.json
+.env
+.DS_Store
